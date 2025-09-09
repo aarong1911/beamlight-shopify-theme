@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <div class="wrapper">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. All rights reserved.</p>
+    <form method="post" action="/contact#newsletter">
+      <input type="email" name="contact[email]" placeholder="Join our newsletter">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+  <style>
+    .site-footer { text-align:center; padding:40px 20px; background:#111; color:#fff; }
+    .site-footer input { padding:10px; margin-top:10px; }
+    .site-footer button { padding:10px 20px; background:#d4af37; border:none; cursor:pointer; }
+  </style>
+</footer>
